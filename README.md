@@ -1,6 +1,6 @@
 # TWINLΞSS – official website
 
-Live: https://twinlessmusic.github.io/
+Live: https://twinlessmusic.com/
 
 Static site hosted for free on GitHub Pages.
 
