@@ -24,7 +24,7 @@
 
 const GIGS = [
   {
-    date: "2026-12-04", venue: "Dreamisu", event: "DJ Set", time: "Time TBA", city: "Cologne",
+    date: "2026-12-04", venue: "Dreamisu", event: "DJ Set", time: "19:00 – 21:00", city: "Cologne",
     map: "https://maps.app.goo.gl/SBqHKs3AHFNFFbu59", link: "",
   },
   {
