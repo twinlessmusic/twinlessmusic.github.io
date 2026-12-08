@@ -31,10 +31,6 @@ const GIGS = [
     date: "2026-12-12", venue: "LAP Coffee", event: "Coffee Rave", time: "18:00 – 21:00", city: "Cologne",
     map: "https://maps.app.goo.gl/Q3nRRkDAnoX3juVW7", link: "",
   },
-  {
-    date: "2026-12-19", venue: "Black Coffee", event: "Night Session", time: "21:00 – 00:00", city: "Cologne",
-    map: "https://maps.app.goo.gl/3t4rHgqSq4m1q6bu6", link: "",
-  },
 ];
 
 /* ---------- no need to edit anything below this line ---------- */
